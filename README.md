@@ -1,16 +1,30 @@
-## Hi there 👋
+Zidan Al-Bushari
 
-<!--
-**zadeinahmed5-gif/zadeinahmed5-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent Research | Advanced Signal Processing | Mathematical Modeling | Emerging Quantum Technologies
 
-Here are some ideas to get you started:
+Welcome to my research profile.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am interested in exploring advanced mathematical and computational approaches to signal processing, noise separation, and emerging information technologies.
+
+Research Interests
+
+- Advanced Noise Separation
+- Mathematical Signal Analysis
+- Signal Processing and Computational Modeling
+- Quantum Computing and Qubit-Based Memory
+- Emerging Information Storage Technologies
+
+Research Focus
+
+Advanced Noise Separation and Mathematical Signal Analysis
+
+An independent research project exploring mathematical frameworks and computational approaches for advanced signal analysis and noise separation.
+
+Research Approach
+
+Exploring interdisciplinary ideas through mathematical reasoning, computational methods, and theoretical analysis.
+
+Research Identity
+
+- ORCID: Connected to GitHub
+- Location: Sana'a, Yemen
